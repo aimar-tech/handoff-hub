@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "handoff_hub": {
+      "type": "http",
+      "url": "https://handoff.aimar.cc/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TOKEN>"
+      }
+    }
+  }
+}

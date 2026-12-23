@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest an improvement to Handoff Hub, the MCP tools, or documentation
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What workflow or problem are you trying to solve?
+      description: Concrete cross-agent or cross-device examples help the most.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true

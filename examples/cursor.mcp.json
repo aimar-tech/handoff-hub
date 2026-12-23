@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "handoff_hub": {
+      "url": "https://handoff.aimar.cc/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TOKEN>"
+      }
+    }
+  }
+}

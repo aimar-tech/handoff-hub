@@ -1,0 +1,23 @@
+name: Client Integration Request
+description: Ask for setup instructions or compatibility help for another MCP client
+labels: ["client-support"]
+body:
+  - type: input
+    id: client_name
+    attributes:
+      label: MCP client name & version
+      placeholder: e.g. Windsurf, Zed, Cline, OpenCode, etc.
+    validations:
+      required: true
+  - type: input
+    id: client_docs
+    attributes:
+      label: Link to the client's MCP documentation (optional)
+      placeholder: https://...
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you try or what config format does it expect?
+      description: Share whether the client supports Streamable HTTP MCP servers and Bearer headers (without pasting your token).
+    validations:
+      required: true

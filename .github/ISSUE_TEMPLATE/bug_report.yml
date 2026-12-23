@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a problem with MCP setup, recall/commit behavior, or the web console
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! **Never paste your access token, sign-in code, or private credentials.**
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - MCP connection / authentication
+        - recall_handoff
+        - commit_handoff / background merge
+        - Dream curation
+        - Web console / export
+        - Documentation / config example
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client & OS
+      placeholder: e.g. Codex CLI 0.x on macOS 15 / Claude Code on Ubuntu 24.04
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the expected behavior and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or sanitized snippet (optional)
+      description: Remove any Bearer tokens or personal emails before posting.

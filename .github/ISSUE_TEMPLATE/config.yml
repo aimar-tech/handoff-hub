@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Handoff Hub Web Console
+    url: https://handoff.aimar.cc
+    about: Sign in, manage access tokens, browse tasks, and export Markdown memory.
+  - name: Setup Guide
+    url: https://github.com/aimar-tech/handoff-hub/blob/master/docs/setup.md
+    about: Step-by-step MCP configuration for Codex, Cursor, Claude Code, VS Code Copilot, and Antigravity.
+  - name: Account, Privacy & Billing Support
+    url: mailto:dev4aimar@hotmail.com
+    about: Email directly for private account, privacy, or billing questions.
