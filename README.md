@@ -1,5 +1,7 @@
 # Handoff Hub
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aimar-tech/handoff-hub)
+
 **Shared engineering memory across AI coding agents via MCP.**
 
 *Git remembers your code. Handoff Hub remembers why.*
