@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aimar-tech/handoff-hub",
+  "title": "Handoff Hub",
+  "description": "Shared engineering memory across AI coding agents (Codex, Cursor, Claude Code, Copilot) via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://handoff.aimar.cc",
+  "repository": {
+    "url": "https://github.com/aimar-tech/handoff-hub",
+    "source": "github",
+    "id": "1508086381"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://handoff.aimar.cc/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token from handoff.aimar.cc (Setup & devices)",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "Handoff Hub per-device access token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
