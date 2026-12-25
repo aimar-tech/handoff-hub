@@ -1,5 +1,7 @@
 # Handoff Hub
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aimar-tech-handoff-hub-8b5ef1f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aimar-tech-handoff-hub-8b5ef1f4)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aimar-tech/handoff-hub)
 
 **Shared engineering memory across AI coding agents via MCP.**
