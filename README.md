@@ -1,7 +1,12 @@
 # Handoff Hub
 
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-v1.0.0-1f6feb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=handoff-hub)
+[![Glama MCP Connector](https://img.shields.io/badge/Glama-Healthy_MCP-22c55e)](https://glama.ai/mcp/connectors/io.github.aimar-tech/handoff-hub)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aimar-tech/handoff-hub)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aimar-tech-handoff-hub-8b5ef1f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aimar-tech-handoff-hub-8b5ef1f4)
+[![Serverdex Report Card A](https://serverdex.io/server/io-github-aimar-tech-handoff-hub/report-badge.svg)](https://serverdex.io/server/io-github-aimar-tech-handoff-hub)
+
+<a href="https://missumai.com/p/handoff-hub"><img src="https://missumai.com/badge/light.svg" alt="Featured on MissumAI" width="132" height="36"></a>
 
 **Set up MCP once and stay in your chat.** Shared engineering memory across AI coding agents without copy-pasting or another daily dashboard.
 
