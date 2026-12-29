@@ -119,7 +119,7 @@ Copy the rules from [docs/agent-rules.md](docs/agent-rules.md) into your client'
 
 ## Plans
 
-- **Free** — Includes a monthly write allowance, unlimited recall and web browsing, up to 20 per-device tokens, and full Markdown memory export. No credit card required.
+- **Free** — Includes a monthly write allowance (each applied handoff counts as 1 write; recall and web browsing are unlimited), up to 20 per-device tokens, and full Markdown memory export. No credit card required.
 - **Pro** — Higher monthly write allowance plus daily **Dream** curation (automatic task review, duplicate merging, and archiving of inactive work).
 
 See [handoff.aimar.cc/#plans](https://handoff.aimar.cc/#plans) for current allowances and pricing.
