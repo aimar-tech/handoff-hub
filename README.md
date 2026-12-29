@@ -1,12 +1,13 @@
 # Handoff Hub
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aimar-tech/handoff-hub)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aimar-tech-handoff-hub-8b5ef1f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aimar-tech-handoff-hub-8b5ef1f4)
 
-**Shared engineering memory across AI coding agents via MCP.**
+**Set up MCP once and stay in your chat.** Shared engineering memory across AI coding agents without copy-pasting or another daily dashboard.
 
 *Git remembers your code. Handoff Hub remembers why.*
 
-[Website](https://handoff.aimar.cc) · [Setup Guide](docs/setup.md) · [Agent Rules](docs/agent-rules.md) · [Privacy & Data](docs/privacy-and-data.md) · [YouTube](https://www.youtube.com/@HandoffHub) · [Issues](https://github.com/aimar-tech/handoff-hub/issues)
+[Website](https://handoff.aimar.cc) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=handoff-hub) · [Glama Connector](https://glama.ai/mcp/connectors/io.github.aimar-tech/handoff-hub) · [Setup Guide](docs/setup.md) · [Agent Rules](docs/agent-rules.md) · [Privacy & Data](docs/privacy-and-data.md) · [YouTube](https://www.youtube.com/@HandoffHub) · [Issues](https://github.com/aimar-tech/handoff-hub/issues)
 
 ---
 
@@ -46,7 +47,7 @@ Instead of scraping full IDE chat logs or indexing your repository, Handoff Hub 
    - `commit_handoff` — Durably submits checkpoints (decisions, verified milestones, blockers, next steps). The Hub merges updates into structured per-task memory in the background without blocking your agent.
    - `dream_status` — Reads background curation and archiving reports (Pro).
 
-You can inspect all tasks, conventions, and preferences in the web console at [handoff.aimar.cc](https://handoff.aimar.cc) and export everything as Markdown at any time.
+Day to day, everything runs inside your AI chat via MCP. The web console at [handoff.aimar.cc](https://handoff.aimar.cc) is mainly for one-time token setup—plus an optional **Memory** tab whenever you want a task-by-task overview or Markdown export.
 
 ---
 
@@ -116,7 +117,7 @@ Copy the rules from [docs/agent-rules.md](docs/agent-rules.md) into your client'
 - **Free** — Includes a monthly write allowance, unlimited recall and web browsing, up to 20 per-device tokens, and full Markdown memory export. No credit card required.
 - **Pro** — Higher monthly write allowance plus daily **Dream** curation (automatic task review, duplicate merging, and archiving of inactive work).
 
-See [handoff.aimar.cc/#pricing](https://handoff.aimar.cc/#pricing) for current allowances and pricing.
+See [handoff.aimar.cc/#plans](https://handoff.aimar.cc/#plans) for current allowances and pricing.
 
 ---
 
