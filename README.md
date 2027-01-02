@@ -109,11 +109,15 @@ See [docs/setup.md](docs/setup.md) for Windows paths, merge instructions, and tr
 
 Copy the rules from [docs/agent-rules.md](docs/agent-rules.md) into your client's rules file so your assistant knows when to call `recall_handoff` and `commit_handoff` automatically.
 
-### 4. Test your first handoff
+### 4. Continue a Codex task in Antigravity or Claude Code
 
-1. In your current chat, make or state a real project constraint and let your assistant call `commit_handoff`.
-2. Open a fresh chat (or switch to another connected agent) and ask to continue that task.
-3. Confirm it calls `recall_handoff` and picks up the decision without you re-explaining it.
+Choose a non-sensitive decision from your current project. Connect both tools to the same workspace. This also works with other supported clients or a fresh chat in one tool. The [hosted service processes submitted notes](docs/privacy-and-data.md). Keep secrets and private code out of the note.
+
+1. **In the current chat**, ask your assistant to save the decision, its reason and the next step with `commit_handoff`. Ask for the task ID if available.
+2. **Before switching**, check that **Memory** shows the decision and why you made it. If it’s missing, ask your assistant to check the submission with `recall_handoff` using the commit ID. A note can still need more context even when `pending_commits` is zero. [Troubleshooting](docs/setup.md#troubleshooting)
+3. **Open a new chat** with the same project files available. Give it just the task name. Try “Continue [task]. What should stay the same, why, and what will you do next?” Check that the assistant calls `recall_handoff` and follows the actual constraint when it continues the work.
+
+If you had to repeat anything, [tell us which step needed help](https://github.com/aimar-tech/handoff-hub/issues). Leave out private project details and tokens.
 
 ---
 
